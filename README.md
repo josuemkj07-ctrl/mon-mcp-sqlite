@@ -8,7 +8,7 @@ Exemple : « Qui sont les 3 membres les plus bavards ? » L'IA choisit le bon ou
 
 Le serveur, déployé sur Render, est appelé depuis Claude :
 
-![Claude utilise le serveur pour afficher les 3 membres les plus bavards : Zephyr, Harper et Tatum](images/exemple-claude.png)
+![Claude utilise le serveur pour afficher les 3 membres les plus bavards : Zephyr, Harper et Tatum](images/exemple-claude.webp)
 
 ## Outils disponibles
 
