@@ -4,6 +4,12 @@ Un serveur [MCP](https://modelcontextprotocol.io) en Python qui permet à une IA
 
 Exemple : « Qui sont les 3 membres les plus bavards ? » L'IA choisit le bon outil, le serveur interroge la base et renvoie le résultat.
 
+## Exemple d'utilisation
+
+Le serveur, déployé sur Render, est appelé depuis Claude :
+
+![Claude utilise le serveur pour afficher les 3 membres les plus bavards : Zephyr, Harper et Tatum](images/exemple-claude.png)
+
 ## Outils disponibles
 
 | Outil | Rôle | Paramètres |
